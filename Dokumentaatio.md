@@ -1,7 +1,7 @@
 OTTAKAA LFS JA MERGETOOL KÄYTTÖÖN ENNEN OMINAISUUKSIEN PUSKEMISTA TAI KAIKKI RÄJÄHTÄÄ
 
 Ajatuksia:
-* Artemis ei ole ergonominen. Kiire ja hankaluus on osa peliä.
+* Artemis ei ole helppo käyttää. Kiire ja hankaluus ovat osa peliä.
 
 Alustava kasa ominaisuuksia:
 * Artemis
